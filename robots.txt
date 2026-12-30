@@ -1,0 +1,11 @@
+# Public search access. Search access does not require model-training access.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://prameshkhatri.com.np/sitemap.xml
