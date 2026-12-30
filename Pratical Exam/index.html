@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EC3122 Practical Test</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+
+        <section id="question1">
+            <h1>Question 1: College Routine</h1>
+            <div class="table-wrapper">
+                <table>
+                    <tr>
+                        <th class="table-title" colspan="5">COLLEGE ROUTINE<br>Morning Schedule</th>
+                    </tr>
+                    <tr>
+                        <th></th>
+                        <th>8:00 &ndash; 9:00</th>
+                        <th>9:00-10:00</th>
+                        <th>10:00-10:30</th>
+                        <th>10:30-11:30</th>
+                    </tr>
+                    <tr>
+                        <th>Sun</th>
+                        <td>EC3122</td>
+                        <td>EC3105</td>
+                        <td class="break" rowspan="2">BREAK</td>
+                        <td>EC3352</td>
+                    </tr>
+                    <tr>
+                        <th>Mon</th>
+                        <td>EC3122</td>
+                        <td>EC3105</td>
+                        <td>EC3352</td>
+                    </tr>
+                </table>
+            </div>
+            <p class="caption">Table 1</p>
+        </section>
+
+        <section id="question2">
+            <h1>Question 2: Nested List</h1>
+            <ol>
+                <li>Coffee
+                    <ul type="disc">
+                        <li>Caff&eacute; Mocha</li>
+                        <li>Caff&egrave; Americano</li>
+                    </ul>
+                </li>
+                <li>Tea
+                    <ol type="a">
+                        <li>Masala Tea</li>
+                        <li>Green Tea</li>
+                        <li>Black Tea</li>
+                    </ol>
+                </li>
+            </ol>
+        </section>
+
+        <section id="question3">
+            <h1>Question 3: Login Form</h1>
+            <form id="login-form" onsubmit="return validateForm()" novalidate>
+                <fieldset>
+                    <legend>LOGIN</legend>
+                    <input class="login-input" type="email" id="email" name="email"
+                           placeholder="Email *" aria-label="Email" required>
+                    <p class="error" id="email-error"></p>
+                    <input class="login-input" type="password" id="password" name="password"
+                           placeholder="Password *" aria-label="Password" required>
+                    <p class="error" id="password-error"></p>
+                    <label class="remember" for="remember">
+                        <input type="checkbox" id="remember" name="remember">
+                        <em>Remember login credentials.</em>
+                    </label>
+                    <button type="submit">Login</button>
+                    <p id="result" role="status"></p>
+                </fieldset>
+            </form>
+            <p class="caption form-caption">Figure 2</p>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

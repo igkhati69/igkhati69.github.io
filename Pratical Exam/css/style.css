@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 30px;
+    font-family: "Times New Roman", serif;
+    font-size: 20px;
+}
+
+main {
+    max-width: 950px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 22px;
+}
+
+.caption {
+    text-align: center;
+    margin-top: 6px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.table-title {
+    text-align: center;
+    background-color: #d9d9d9;
+}
+
+.break {
+    color: red;
+}
+
+form {
+    width: 390px;
+    max-width: 100%;
+}
+fieldset {
+    border: 2px solid black;
+    margin: 0;
+    padding: 10px;
+}
+legend {
+    font-weight: bold;
+    padding: 0 12px;
+}
+.login-input {
+    width: 100%;
+    border: 2px solid black;
+    padding: 12px;
+    margin-bottom: 14px;
+    font-size: 18px;
+}
+.remember {
+    display: block;
+    margin-bottom: 18px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+.remember input {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+button {
+    width: 160px;
+    padding: 8px;
+    border: 0;
+    background-color: #3c3939;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+.error {
+    color: red;
+    font-size: 14px;
+    margin: 0 0 10px;
+}
+#result {
+    color: green;
+    font-size: 15px;
+}
+.error:empty, #result:empty {
+    display: none;
+}
+.form-caption {
+    width: 390px;
+    max-width: 100%;
+}
