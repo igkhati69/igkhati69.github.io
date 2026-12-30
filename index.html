@@ -1006,6 +1006,41 @@ textarea {
 
 }
 
+
+/* Portrait: preserve the full photo instead of cropping it into an arch. */
+.portrait-card {
+  border-radius: 20px;
+  padding: clamp(20px, 3vw, 28px);
+  min-height: 0;
+  max-width: 400px;
+  justify-self: center;
+  box-shadow: var(--shadow);
+}
+.portrait-art {
+  width: min(100%, 300px);
+  height: auto;
+  aspect-ratio: 587 / 782;
+  margin-inline: auto;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.portrait-art::before, .portrait-art::after { display: none; }
+.portrait {
+  object-fit: contain;
+  object-position: center;
+  border-radius: 12px;
+}
+.portrait-caption {
+  margin-top: 22px;
+  padding-top: 18px;
+  align-items: center;
+}
+@media (max-width: 380px) {
+  .portrait-caption { gap: 10px; }
+  .portrait-caption .badge { font-size: 22px; }
+}
+
 @media print{
 header,.actions,.form-card,.copy-email,#print-resume,footer>a{
 display:none!important}
